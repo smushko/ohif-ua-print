@@ -8,16 +8,16 @@ A Ukrainian interface and print workflow for OHIF Viewer v3.12.10. The print dia
 ## 📸 Screenshots
 
 ### Ukrainian study list
-![Study list](docs/images/studies.png)
+![Study list](studies.png)
 
 ### DICOM viewer
-![DICOM Viewer](docs/images/viewer.png)
+![DICOM Viewer](viewer.png)
 
 ### Advanced printing interface
-![Print Dialog](docs/images/print-dialog.png)
+![Print Dialog](print-dialog.png)
 
 ### A4 print preview
-<img src="docs/images/preview.png" width="500">
+<img src="preview.png" width="500">
 
 > Screenshots have been edited for privacy.
 > Radiographs are synthetic illustrations.
