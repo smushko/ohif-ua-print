@@ -5,7 +5,22 @@
 A Ukrainian interface and print workflow for OHIF Viewer v3.12.10. The print dialog lets a user choose individual frames from a study, compose an A4 sheet and control annotations and patient details separately.
 
 **Source patch preview.** This repository contains a downstream patch for OHIF v3.12.10. No viewer binaries or patient images are bundled. No clinical validation is claimed.
+## 📸 Screenshots
 
+### Ukrainian study list
+![Study list](docs/images/studies.png)
+
+### DICOM viewer
+![DICOM Viewer](docs/images/viewer.png)
+
+### Advanced printing interface
+![Print Dialog](docs/images/print-dialog.png)
+
+### A4 print preview
+<img src="docs/images/preview.png" width="500">
+
+> Screenshots have been edited for privacy.
+> Radiographs are synthetic illustrations.
 ## Try in a new checkout
 
 Run these commands from the unpacked project directory with Git and Python 3 installed. Use a disposable development system.
